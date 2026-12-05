@@ -6,6 +6,11 @@ author_profile: true
 redirect_from: 
   - /about/
   - /about.html
+sidebar:
+  - text: |
+      <div style="max-width: 200px; margin-top: 1rem;">
+        <script type="text/javascript" id="mapmyvisitors" src="//mapmyvisitors.com/map.js?d=S6lnUxM3STsU-1O4aSTlbZeeIqczCfvC2gCiSFPvTCE&cl=ffffff&w=a"></script>
+      </div>
 ---
 
 {% if site.google_scholar_stats_use_cdn %}
@@ -356,7 +361,3 @@ School of Cyber Science and Technology, mentored by Prof. [Nenghao Yu]([https://
     }
   });
 </script>
-
-<div style="max-width: 360px; margin: 1.5rem auto;">
-  <script type="text/javascript" id="mapmyvisitors" src="//mapmyvisitors.com/map.js?d=S6lnUxM3STsU-1O4aSTlbZeeIqczCfvC2gCiSFPvTCE&cl=ffffff&w=a"></script>
-</div>
