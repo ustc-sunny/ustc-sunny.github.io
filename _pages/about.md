@@ -356,3 +356,7 @@ School of Cyber Science and Technology, mentored by Prof. [Nenghao Yu]([https://
     }
   });
 </script>
+
+<div style="max-width: 360px; margin: 1.5rem auto;">
+  <script type="text/javascript" id="mapmyvisitors" src="//mapmyvisitors.com/map.js?d=S6lnUxM3STsU-1O4aSTlbZeeIqczCfvC2gCiSFPvTCE&cl=ffffff&w=a"></script>
+</div>
