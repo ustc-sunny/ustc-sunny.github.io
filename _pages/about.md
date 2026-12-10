@@ -6,11 +6,6 @@ author_profile: true
 redirect_from: 
   - /about/
   - /about.html
-sidebar:
-  - text: |
-      <div style="max-width: 200px; margin-top: 1rem;">
-        <script type="text/javascript" id="mapmyvisitors" src="//mapmyvisitors.com/map.js?d=S6lnUxM3STsU-1O4aSTlbZeeIqczCfvC2gCiSFPvTCE&cl=ffffff&w=a"></script>
-      </div>
 ---
 
 {% if site.google_scholar_stats_use_cdn %}
