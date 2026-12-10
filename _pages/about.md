@@ -43,6 +43,7 @@ Please don't hesitate to contact me if you are interested in collaborating on my
 ## Preprints
 
 <ul id="preprint-list">
+  <li markdown="span"><span style="font-family: Arial; font-size:medium;">Minghao Gan, **He Sun**, Yapeng Jiang, Chuan Wu, Shinan Liu. "Unifying Mixed-Precision KV Cache Policies for LLM Serving with Allotrope", Arxiv' 26 [[Paper]](https://arxiv.org/abs/2612.14202)</span></li>
   <li markdown="span"><span style="font-family: Arial; font-size:medium;">Yin Xu, Yongbo Yang, **He Sun**<sup title="Corresponding author">✉</sup>, Miao Sun, Mingjun Xiao. "SMELL: Sparsity-aware Memory Efficient Federated Fine-tuning for Long-context LLMs", Arxiv' 26 [[Paper]](https://arxiv.org/pdf/2611.19349)</span></li>
   <li markdown="span"><span style="font-family: Arial; font-size:medium;">**He Sun**, Shinan Liu, Siyuan Ma, Junhao Li, Mingjun Xiao, Wenhao Jiang. "Agent-Assisted Side-Channel Attacks on Non-Prefix KV Cache in RAG ". Arxiv' 26 [[Paper]](https://arxiv.org/abs/2606.21842)[[Twitter Post]](https://x.com/gastronomy/status/2069246521531396456)[[Paper Review]](https://www.dailysecurity.cn/topics/LLM-security-2/) </span></li>
   <li markdown="span"><span style="font-family: Arial; font-size:medium;">**He Sun**, Shinan Liu, Li Li, Mingjun Xiao. "HillInfer: Efficient Long-Context LLM Inference on the Edge with Hierarchical KV Eviction using SmartSSD". Arxiv' 26 [[Paper]](https://arxiv.org/abs/2602.18750) [[Twitter Post]](https://x.com/WWVY/status/2026232659219804577) </span></li>
