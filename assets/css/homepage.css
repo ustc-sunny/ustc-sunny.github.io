@@ -290,7 +290,6 @@ h2 + .talk { padding-top: 0; }
 .talk:has(+ h2) { border-bottom: 0; padding-bottom: 0; }
 .talk-links { display: flex; flex-wrap: wrap; gap: 0 1.25rem; margin-top: .35rem; }
 .talk-links a { display: inline-flex; align-items: center; min-height: 44px; font-size: .96rem; font-weight: 600; }
-.talk-links a[download] { background: var(--tint); padding: 0 .85rem; border-radius: 7px; }
 .citation { color: var(--secondary); margin-top: .12rem; font-size: .96rem; }
 .citation a { display: inline-block; font-weight: 600; margin-right: .6rem; }
 #publications-toggle { padding: 0 1rem; border: 1px solid var(--line); border-radius: 7px; margin-top: 1.3rem; }

@@ -162,7 +162,6 @@ School of Cyber Science and Technology, mentored by Prof. [Nenghao Yu](https://s
     <div class="talk-links">
       <a href="{{ '/files/talks/kdd-2026/KDD2026-HeimdaLLM-Slides.pdf' | relative_url }}">Slides (PDF)</a>
       <a href="{{ '/files/talks/kdd-2026/KDD2026-HeimdaLLM-Poster.pdf' | relative_url }}">Poster (PDF)</a>
-      <a href="{{ '/files/talks/kdd-2026/KDD2026-HeimdaLLM.zip' | relative_url }}" download target="_self" title="Slides in PowerPoint and PDF, plus the poster PDF">Download all (ZIP, 21 MB)</a>
     </div>
   </div>
 </article>
