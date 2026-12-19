@@ -1,8 +1,8 @@
 <!doctype html>
 <html lang="en" class="no-js">
   <head>
-    {% include head.html %}
-    {% include head/custom.html %}
+    {% include shared/head.html %}
+    {% include shared/head-custom.html %}
     <script>
       try {
         if (localStorage.getItem('hs-theme') === 'dark') document.documentElement.dataset.theme = 'dark';
@@ -53,7 +53,7 @@
       </div>
     </header>
     <main id="main">
-      {% include hero.html %}
+      {% include home/hero.html %}
       <div class="wrap content">
         {{ content }}
       </div>
@@ -62,6 +62,6 @@
       <a href="mailto:{{ site.author.email }}">{{ site.author.email }}</a>
       <a href="#about-me" target="_self">Back to top ↑</a>
     </footer>
-    {% include analytics.html %}
+    {% include shared/analytics.html %}
   </body>
 </html>

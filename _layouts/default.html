@@ -5,17 +5,17 @@ layout: compress
 <!doctype html>
 <html lang="en" class="no-js">
   <head>
-    {% include head.html %}
-    {% include head/custom.html %}
+    {% include shared/head.html %}
+    {% include shared/head-custom.html %}
   </head>
 
   <body>
 
-    {% include browser-upgrade.html %}
-    {% include masthead.html %}
+    {% include default/browser-upgrade.html %}
+    {% include default/masthead.html %}
 
     <div id="main" role="main">
-      {% include sidebar.html %}
+      {% include default/sidebar.html %}
     
       <article class="page" itemscope itemtype="http://schema.org/CreativeWork">
         {% if page.title %}<meta itemprop="headline" content="{{ page.title | markdownify | strip_html | strip_newlines | escape_once }}">{% endif %}
@@ -27,7 +27,7 @@ layout: compress
       </article>
     </div>
 
-    {% include scripts.html %}
+    {% include default/scripts.html %}
 
   </body>
 </html>

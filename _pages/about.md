@@ -41,7 +41,7 @@ I welcome research collaborations. [Get in touch](mailto:hesun@hku.hk).
 
 <section class="news" aria-labelledby="-news">
 <h2 id="-news">News</h2>
-{% include news.html %}
+{% include home/news.html %}
 </section>
 </div>
 
@@ -55,13 +55,13 @@ I welcome research collaborations. [Get in touch](mailto:hesun@hku.hk).
 ### Preprints
 
 <div id="preprint-list">
-{% include publications.html papers=site.data.preprints %}
+{% include home/publications.html papers=site.data.preprints %}
 </div>
 
 ### Selected Papers
 
 <div id="publication-list">
-{% include publications.html papers=site.data.publications %}
+{% include home/publications.html papers=site.data.publications %}
 </div>
 
 <div id="book-chapters" markdown="1">
@@ -154,35 +154,7 @@ School of Cyber Science and Technology, mentored by Prof. [Nenghao Yu](https://s
 
 <h2 id="-invited-talks">Talks</h2>
 
-<article class="talk" id="heimdallm-kdd-2026">
-  <time class="venue" datetime="2026-08">Aug 2026</time>
-  <div>
-    <h3>HeimdaLLM: Efficient Cloud-assisted Federated Fine-tuning with Zeroth-Order Rectification for LLMs</h3>
-    <p class="citation">ACM SIGKDD 2026 · Jeju, South Korea</p>
-    <div class="talk-links">
-      <a href="{{ '/files/talks/kdd-2026/KDD2026-HeimdaLLM-Slides.pdf' | relative_url }}">Slides (PDF)</a>
-      <a href="{{ '/files/talks/kdd-2026/KDD2026-HeimdaLLM-Poster.pdf' | relative_url }}">Poster (PDF)</a>
-    </div>
-  </div>
-</article>
-
-<article class="talk">
-  <time class="venue" datetime="2024-07-20">Jul 2024</time>
-  <div>
-    <h3>CIBD 2024</h3>
-    <p class="citation">July 20 · State Key Laboratory of Cognitive Intelligence, USTC &amp; iFlytek, Hefei</p>
-    <div class="talk-links"><a href="https://ustc-sunny.github.io/CIBD2024_sunhe.pdf">Poster (PDF)</a></div>
-  </div>
-</article>
-
-<article class="talk">
-  <time class="venue" datetime="2023-05">May 2023</time>
-  <div>
-    <h3>IEEE INFOCOM 2023</h3>
-    <p class="citation">May 17–20 · Stevens Institute of Technology, New York Area</p>
-    <div class="talk-links"><a href="https://ustc-sunny.github.io/INFOCOM2023_slides.pdf">Slides (PDF)</a></div>
-  </div>
-</article>
+{% include home/talks.html %}
 
 <h2 id="-Project">Grants</h2>
 
@@ -197,47 +169,4 @@ School of Cyber Science and Technology, mentored by Prof. [Nenghao Yu](https://s
 - **Favorite**: Football team: Manchester City; NBA team: L.A. Lakers; Singers: Jay Chou, Lei Zhao, Eson, JJ, GEM, Leehom
 - **Photos** from my travels, conferences and daily life
 
-<div class="photo-grid">
-  <button type="button" class="photo-item">
-    <img loading="lazy" src="{{ '/images/guilin.jpg' | relative_url }}" alt="">
-    <span>Landscape of Guilin 📍 Guilin, Guangxi</span>
-  </button>
-  <button type="button" class="photo-item">
-    <img loading="lazy" src="{{ '/images/newyork.png' | relative_url }}" alt="">
-    <span>Statue of Liberty 📍 Manhattan, New York</span>
-  </button>
-  <button type="button" class="photo-item">
-    <img loading="lazy" src="{{ '/images/infocom.png' | relative_url }}" alt="">
-    <span>INFOCOM 2023 📍 Stevens Institute of Technology, New Jersey</span>
-  </button>
-  <button type="button" class="photo-item">
-    <img loading="lazy" src="{{ '/images/shenyang.jpg' | relative_url }}" alt="">
-    <span>Xueliang Zhang's Former Residence with my love 📍 Shenyang, China</span>
-  </button>
-  <button type="button" class="photo-item">
-    <img loading="lazy" src="{{ '/images/shanghai.jpg' | relative_url }}" alt="">
-    <span>Huangpu River 📍 Shanghai, China</span>
-  </button>
-  <button type="button" class="photo-item">
-    <img loading="lazy" src="{{ '/images/pipi.jpg' | relative_url }}" alt="">
-    <span>My Cat PiPi 📍 Macau/Zhuhai, China</span>
-  </button>
-  <button type="button" class="photo-item">
-    <img loading="lazy" src="{{ '/images/changsha.jpg' | relative_url }}" alt="">
-    <span>沁园春·长沙, Mao's calligraphy 📍 Jinan, China</span>
-  </button>
-  <button type="button" class="photo-item">
-    <img loading="lazy" src="{{ '/images/xue.jpg' | relative_url }}" alt="">
-    <span>沁园春·雪, Mao's calligraphy 📍 Jinan, China</span>
-  </button>
-  <button type="button" class="photo-item">
-    <img loading="lazy" src="{{ '/images/kdd-2026-jeju.jpeg' | relative_url }}" alt="">
-    <span>KDD 2026 📍 Jeju, South Korea</span>
-  </button>
-</div>
-
-<dialog id="lightbox" aria-label="Photo viewer">
-  <button type="button" aria-label="Close photo" autofocus>×</button>
-  <img alt="">
-  <p></p>
-</dialog>
+{% include home/gallery.html -%}

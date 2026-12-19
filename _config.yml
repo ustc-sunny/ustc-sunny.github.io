@@ -59,11 +59,17 @@ author:
   wikipedia        :
 
 
+# Publish downloads and the verification file at their existing URLs.
+# A file in _public/ keeps the path following that directory.
+collections:
+  public:
+    output: true
+    permalink: /:path
+
 # Reading Files
 include:
   - .htaccess
   - _pages
-  - files
 exclude:
   - docs
   - google_scholar_crawler

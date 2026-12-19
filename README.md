@@ -1,72 +1,40 @@
+# He Sun · Academic homepage
 
-<h1 align="center">
-AcadHomepage
-</h1>
+[Website](https://sunhe.work/) · [中文说明](docs/README-zh.md)
 
-<div align="center">
+Jekyll builds this site from the `main` branch. GitHub Pages publishes it at the domain in [CNAME](CNAME).
 
-[![](https://img.shields.io/github/stars/RayeRen/acad-homepage.github.io)](https://github.com/RayeRen/acad-homepage.github.io)
-[![](https://img.shields.io/github/forks/RayeRen/acad-homepage.github.io)](https://github.com/RayeRen/acad-homepage.github.io)
-[![](https://img.shields.io/github/issues/RayeRen/acad-homepage.github.io)](https://github.com/RayeRen/acad-homepage.github.io)
-[![](https://img.shields.io/github/license/RayeRen/acad-homepage.github.io)](https://github.com/RayeRen/acad-homepage.github.io/blob/main/LICENSE)  | [中文文档](./docs/README-zh.md) 
-</div>
+## Where to edit
 
-<p align="center">A Modern and Responsive Academic Personal Homepage</p>
+| Content | Source |
+| --- | --- |
+| Profile, experience, services, honors and grants | [`_pages/about.md`](_pages/about.md) |
+| Name, email, portrait and profile links | [`_config.yml`](_config.yml) and [`hero.html`](_includes/home/hero.html) |
+| Navigation and news | [`navigation.yml`](_data/navigation.yml) and [`news.yml`](_data/news.yml) |
+| Publications and preprints | [`publications.yml`](_data/publications.yml) and [`preprints.yml`](_data/preprints.yml) |
+| Talks, slides and posters | [`talks.html`](_includes/home/talks.html) and [`_public/`](_public/) |
+| Photos and captions | [`images/`](images/) and [`gallery.html`](_includes/home/gallery.html) |
+| Systems for AI reading list | [`GoodPapers.md`](GoodPapers.md) |
 
-<p align="center">
-    <br>
-    <img src="docs/screenshot.png" width="100%"/>
-    <br>
-</p>
+To add a talk, put the PDFs in `_public/files/talks/<event-year>/` and link them from `talks.html`. Jekyll drops the `_public/` prefix when publishing. For example, `_public/resume_hesun.pdf` is served at `/resume_hesun.pdf`. Keep existing filenames intact so shared links and Google site verification continue to work.
 
-Some examples:
-- [Demo Page](https://rayeren.github.io/acad-homepage.github.io/)
-- [Personal Homepage of the author](https://rayeren.github.io/)
+## How the site fits together
 
-## Key Features
-- **Automatically update google scholar citations**: using the google scholar crawler and github action, this REPO can update the author citations and publication citations automatically.
-- **Support Google analytics**: you can trace the traffics of your homepage by easy configuration.
-- **Responsive**: this homepage automatically adjust for different screen sizes and viewports.
-- **Beautiful and Simple Design**: this homepage is beautiful and simple, which is very suitable for academic personal homepage.
-- **SEO**: search Engine Optimization (SEO) helps search engines find the information you publish on your homepage easily, then rank it against similar websites.
+- [`_layouts/`](_layouts/) defines the homepage and the default layout used by the reading list. [`_includes/`](_includes/) groups their components under `home/`, `default/` and `shared/`.
+- [`homepage.css`](assets/css/homepage.css) styles the homepage. [`assets/js/`](assets/js/) contains the navigation, theme, gallery, publication controls and animated background. [`_sass/`](_sass/) supplies styles for the default layout.
+- [`_pages/sitemap.xml`](_pages/sitemap.xml) lists pages and public downloads. The [Scholar workflow](.github/workflows/google_scholar_crawler.yaml) runs [`google_scholar_crawler/`](google_scholar_crawler/) separately and writes citation data to `google-scholar-stats`.
 
-## Quick Start
+## Local preview
 
-1. Fork this REPO and rename to `USERNAME.github.io`, where `USERNAME` is your github USERNAME.
-1. Configure the google scholar citation crawler:
-    1. Find your google scholar ID in the url of your google scholar page (e.g., https://scholar.google.com/citations?user=SCHOLAR_ID), where `SCHOLAR_ID` is your google scholar ID.
-    1. Set GOOGLE_SCHOLAR_ID variable to your google scholar ID in `Settings -> Secrets -> Actions -> New repository secret` of the REPO website with `name=GOOGLE_SCHOLAR_ID` and `value=SCHOLAR_ID`.
-    1. Click the `Action` of the REPO website and enable the workflows by clicking *"I understand my workflows, go ahead and enable them"*. This github action will generate google scholar citation stats data `gs_data.json` in `google-scholar-stats` branch of your REPO. When you update your main branch, this action will be triggered. This action will also be trigger 08:00 UTC everyday.
-1. Generate favicon using [favicon-generator](https://redketchup.io/favicon-generator) and download all generated files to `REPO/images`.
-1. Modify the configuration of your homepage `_config.yml`:
-    1. `title`: the title of your homepage
-    1. `description`: the description of your homepage
-    1. `repository`: USER_NAME/REPO_NAME  
-    1. `google_analytics_id` (optional): google analytics ID
-    1. SEO Related keys (optional): get these keys from search engine consoles (e.g. Google, Bing and Baidu) and paste here.
-    1. `author`: the author information of this homepage, including some other websites, emails, city and univeristy.
-    1. More configuration details are described in the comments.
-1. Add your homepage content in `_pages/about.md`.
-    1. You can use html+markdown syntax just same as jekyll.
-    1. You can use a `<span>` tag with class `show_paper_citations` and attribute `data` to display the citations of your paper. Set the data to the google scholar paper ID. For
-        ```html
-        <span class='show_paper_citations' data='DhtAFkwAAAAJ:ALROH1vI_8AC'></span>
-        ``` 
-        > Q: How to get the google scholar paper ID?   
-        > A: Enter your google scholar homepage and click the paper name. Then you can see the paper ID from `citation_for_view=XXXX`, where `XXXX` is the required paper ID.
-1. Your page will be published at `https://USERNAME.github.io`.
+With Ruby and Bundler installed, run these commands from the repository root.
 
-## Debug Locally
+```sh
+bundle install
+bash run_server.sh
+```
 
-1. Clone your REPO to local using `git clone`.
-1. Install Jekyll building environment, including `Ruby`, `RubyGems`, `GCC` and `Make` following [the installation guide](https://jekyllrb.com/docs/installation/#requirements).
-1. Run `bash run_server.sh` to start Jekyll livereload server.
-1. Open http://127.0.0.1:4000 in your browser.
-1. If you change the source code of the website, the livereload server will automatically refresh.
-1. When you finish the modification of your homepage, `commit` your changings and `push` to your remote REPO using `git` command.
+Open [localhost:4000](http://127.0.0.1:4000/). Restart the server after editing `_config.yml`. Use `bundle exec jekyll build` for a one-time build. Jekyll generates `_site/` locally.
 
-# Acknowledges
+## Credits
 
-- AcadHomepage incorporates Font Awesome, which is distributed under the terms of the SIL OFL 1.1 and MIT License.
-- AcadHomepage is influenced by the github repo [mmistakes/minimal-mistakes](https://github.com/mmistakes/minimal-mistakes), which is distributed under the MIT License.
-- AcadHomepage is influenced by the github repo [academicpages/academicpages.github.io](https://github.com/academicpages/academicpages.github.io), which is distributed under the MIT License.
+Adapted from [AcadHomepage](https://github.com/RayeRen/acad-homepage.github.io), which draws on [Minimal Mistakes](https://github.com/mmistakes/minimal-mistakes) and [Academic Pages](https://github.com/academicpages/academicpages.github.io). See the [MIT license](LICENSE) and [Font Awesome licenses](https://fontawesome.com/license/free).
