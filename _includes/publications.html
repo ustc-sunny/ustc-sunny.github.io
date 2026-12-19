@@ -1,8 +1,18 @@
 <ul class="publication-list">
-  {% for paper in site.data.publications %}
-  <li{% if paper.author_position > 2 and paper.corresponding_author != true %} data-additional-publication{% endif %}>
-    <span class="publication-venue{% if paper.citation contains 'Under Review' %} publication-venue--review{% endif %}">[{{ paper.venue }}]</span>
-    {{ paper.citation | markdownify | remove: '<p>' | remove: '</p>' }}
-  </li>
+  {% for paper in include.papers %}
+    {% comment %}The data files use authors, a quoted title, then publication details.{% endcomment %}
+    {% assign parts = paper.citation | split: '"' %}
+    <li{% if paper.author_position > 2 and paper.corresponding_author != true %} data-additional-publication{% endif %}>
+      <span class="venue">{{ paper.venue }}</span>
+      <div>
+        {% if parts.size == 3 %}
+          <h4>{{ parts[1] | escape }}</h4>
+          {{ parts[0] | markdownify }}
+          <div class="citation">{{ parts[2] | remove_first: ', ' | strip | replace: '[[', '[' | replace: ']](', '](' | markdownify }}</div>
+        {% else %}
+          {{ paper.citation | markdownify }}
+        {% endif %}
+      </div>
+    </li>
   {% endfor %}
 </ul>

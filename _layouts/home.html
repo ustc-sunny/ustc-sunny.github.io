@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    {% include head.html %}
+    {% include head/custom.html %}
+    <script>
+      try {
+        if (localStorage.getItem('hs-theme') === 'dark') document.documentElement.dataset.theme = 'dark';
+      } catch (_) {}
+    </script>
+    <link rel="stylesheet" href="{{ '/assets/css/homepage.css' | relative_url }}?v={{ site.time | date: '%s' }}">
+    <script defer src="{{ '/assets/js/homepage.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
+    <script defer src="{{ '/assets/js/publications.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
+    <script defer src="{{ '/assets/js/wave.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
+  </head>
+  <body>
+    <header class="masthead">
+      <div class="wrap bar">
+        <a class="brand" href="#about-me" target="_self" aria-label="{{ site.author.name }} home">
+          <svg viewBox="0 0 50 34" width="46" height="32" aria-hidden="true">
+            <g transform="translate(7 5) skewX(-13)" fill="none" stroke-width="5" stroke-linejoin="bevel">
+              <path stroke="currentColor" d="M2 0V24M17 0V24M2 12H17"/>
+              <path stroke="var(--cyan)" d="M35 2.5H26L24 5V10L26 12H37L39 14V19L36.5 21.5H22"/>
+              <path stroke="var(--cyan)" d="M38 2.5H43"/>
+            </g>
+          </svg>
+        </a>
+        <nav id="site-nav" aria-label="Main navigation">
+          <button class="menu-toggle" aria-expanded="false" aria-controls="sections" aria-label="Navigation menu">
+            <svg viewBox="0 0 24 24" class="icon" aria-hidden="true"><path d="M3 5h18M3 12h18M3 19h18"/></svg>
+          </button>
+          <div id="sections">
+            <a target="_self" href="#about-me">About</a>
+            {% for link in site.data.navigation.main limit:5 %}
+              <a target="_self" href="{{ link.url | remove_first: '/' }}">{{ link.title }}</a>
+            {% endfor %}
+            <details class="more">
+              <summary>More</summary>
+              <div>
+                {% for link in site.data.navigation.main offset:5 %}
+                  <a target="_self" href="{{ link.url | remove_first: '/' }}">{{ link.title }}</a>
+                {% endfor %}
+              </div>
+            </details>
+          </div>
+        </nav>
+        <button class="theme-toggle" type="button" aria-label="Dark mode" aria-pressed="false" title="Dark mode">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+            <path class="moon" d="M21 13a9 9 0 1 1-10-10 7.6 7.6 0 0 0 10 10Z"/>
+            <g class="sun"><circle cx="12" cy="12" r="4.5"/><path d="M12 1v2m0 18v2M1 12h2m18 0h2M4 4l1.5 1.5m13 13L20 20M4 20l1.5-1.5m13-13L20 4"/></g>
+          </svg>
+        </button>
+      </div>
+    </header>
+    <main id="main">
+      {% include hero.html %}
+      <div class="wrap content">
+        {{ content }}
+      </div>
+    </main>
+    <footer class="wrap">
+      <a href="mailto:{{ site.author.email }}">{{ site.author.email }}</a>
+      <a href="#about-me" target="_self">Back to top ↑</a>
+    </footer>
+    {% include analytics.html %}
+  </body>
+</html>

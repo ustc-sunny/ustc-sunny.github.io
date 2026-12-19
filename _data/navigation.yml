@@ -6,13 +6,13 @@ main:
   - title: "Publications"
     url: "/#-publications"
 
-  - title: "Experiences"
+  - title: "Experience"
     url: "/#-experiences"
   
-  - title: "Professional Services"
+  - title: "Services"
     url: "/#-services"
 
-  - title: "Honors and Awards"
+  - title: "Honors"
     url: "/#-honors-and-awards"
 
   #- title: "Educations"

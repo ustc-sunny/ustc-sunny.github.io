@@ -1,0 +1,37 @@
+{% assign author = site.author %}
+<section class="hero" id="about-me" aria-labelledby="name" itemscope itemtype="https://schema.org/Person">
+  <canvas class="wave" aria-hidden="true"></canvas>
+  <div class="wrap hero-inner">
+    <div class="identity">
+      <div class="fields">ML Systems <span>/</span> Mobile Computing</div>
+      <h1 id="name"><span itemprop="name">{{ author.name }}</span> <span class="chinese" lang="zh" itemprop="alternateName">孙贺</span></h1>
+      <p class="role"><span itemprop="jobTitle">Postdoctoral Fellow</span> at <a href="https://hku.hk" itemprop="affiliation">The University of Hong Kong</a></p>
+      <p class="location">
+        <a href="https://ustc.edu.cn/">Ph.D. from USTC</a>
+        <span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.7"/></svg>{{ author.location }}</span>
+      </p>
+    </div>
+    <div class="portrait">
+      <img src="{{ author.avatar | relative_url }}" alt="Portrait of {{ author.name }}" itemprop="image" width="224" height="224" fetchpriority="high">
+      <svg viewBox="0 0 300 300" fill="none" aria-hidden="true">
+        <circle cx="150" cy="150" r="128" stroke="currentColor" opacity=".58"/>
+        <circle cx="150" cy="150" r="138" stroke="currentColor" stroke-width="4" stroke-dasharray="1 7.028" opacity=".46"/>
+        <circle cx="150" cy="150" r="147" stroke="currentColor" opacity=".22"/>
+        <circle cx="150" cy="150" r="147" stroke="currentColor" stroke-width="2" stroke-dasharray="90 125 16 230.8" transform="rotate(12 150 150)"/>
+        <g fill="currentColor"><circle cx="150" cy="3" r="3" transform="rotate(53 150 150)"/><circle cx="150" cy="297" r="3" transform="rotate(53 150 150)"/></g>
+      </svg>
+    </div>
+    <div class="contact" aria-label="Contact and profiles">
+      <a class="email" href="mailto:{{ author.email }}" itemprop="email">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4.5" width="20" height="15" rx="2.5"/><path d="m3 6 9 7 9-7"/></svg>
+        {{ author.email }}
+      </a>
+      <a href="{{ author.googlescholar }}" itemprop="sameAs">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m1 9 11-5 11 5-11 5zM5 11v6q7 5 14 0v-6M22 10v6"/></svg>
+        Google Scholar
+      </a>
+      <a href="https://github.com/{{ author.github }}" itemprop="sameAs"><span class="brand-icon" aria-hidden="true">&#xf09b;</span>GitHub</a>
+      <a href="{{ author.researchgate }}" itemprop="sameAs"><span class="brand-icon" aria-hidden="true">&#xf4f8;</span>ResearchGate</a>
+    </div>
+  </div>
+</section>
