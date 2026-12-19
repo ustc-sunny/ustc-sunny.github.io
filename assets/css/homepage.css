@@ -266,7 +266,7 @@ li::marker { color: var(--accent); }
 .paper-controls .expand { margin: 0; }
 #preprints { margin-top: 1rem; }
 sup { color: var(--accent); font: 1.1em/0 "Arial Unicode MS", sans-serif; }
-.publication-list > li, .school-box {
+.publication-list > li, .school-box, .talk {
   display: grid;
   grid-template-columns: 7.5rem 1fr;
   align-items: start;
@@ -284,7 +284,13 @@ sup { color: var(--accent); font: 1.1em/0 "Arial Unicode MS", sans-serif; }
   border-radius: 5px;
   padding: .28rem;
 }
-h4 { font-size: 1.16rem; margin: .1rem 0 .3rem; letter-spacing: -.006em; }
+h4, .talk h3 { font-size: 1.16rem; margin: .1rem 0 .3rem; letter-spacing: -.006em; }
+.talk { padding-bottom: .8rem; }
+h2 + .talk { padding-top: 0; }
+.talk:has(+ h2) { border-bottom: 0; padding-bottom: 0; }
+.talk-links { display: flex; flex-wrap: wrap; gap: 0 1.25rem; margin-top: .35rem; }
+.talk-links a { display: inline-flex; align-items: center; min-height: 44px; font-size: .96rem; font-weight: 600; }
+.talk-links a[download] { background: var(--tint); padding: 0 .85rem; border-radius: 7px; }
 .citation { color: var(--secondary); margin-top: .12rem; font-size: .96rem; }
 .citation a { display: inline-block; font-weight: 600; margin-right: .6rem; }
 #publications-toggle { padding: 0 1rem; border: 1px solid var(--line); border-radius: 7px; margin-top: 1.3rem; }
@@ -378,10 +384,10 @@ footer { border-top: 1px solid var(--line); display: flex; justify-content: spac
   .project { padding: .95rem; font-size: .97rem; gap: .65rem; }
   .news-list li { display: block; padding-left: 1.35rem; }
   .news-list time { padding-top: 0; }
-  .publication-list > li { display: block; }
+  .publication-list > li, .talk { display: block; }
   .paper-controls .expand { font-size: .89rem; }
   .venue { display: inline-block; padding: .1rem .5rem; margin-bottom: .55rem; }
-  h4 { font-size: 1.1rem; }
+  h4, .talk h3 { font-size: 1.1rem; }
   .school-box { grid-template-columns: 46px 1fr; gap: .85rem; }
   .school-box img { width: 46px; height: 46px; }
   .photo-grid { gap: .7rem; grid-template-columns: 1fr 1fr; }

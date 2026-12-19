@@ -154,8 +154,36 @@ School of Cyber Science and Technology, mentored by Prof. [Nenghao Yu](https://s
 
 <h2 id="-invited-talks">Talks</h2>
 
-- *2023.05*: &nbsp; IEEE INFOCOM 2023, 17-20 May, Stevens Institute of Technology, New York Area. [slides](https://ustc-sunny.github.io/INFOCOM2023_slides.pdf)
-- *2024.07*: &nbsp; CIBD 2024, 20 July, State Key Laboratory of Cognitive Intelligence, USTC&iFlytek, Hefei. [Poster](https://ustc-sunny.github.io/CIBD2024_sunhe.pdf)
+<article class="talk" id="heimdallm-kdd-2026">
+  <time class="venue" datetime="2026-08">Aug 2026</time>
+  <div>
+    <h3>HeimdaLLM: Efficient Cloud-assisted Federated Fine-tuning with Zeroth-Order Rectification for LLMs</h3>
+    <p class="citation">ACM SIGKDD 2026 · Jeju, South Korea</p>
+    <div class="talk-links">
+      <a href="{{ '/files/talks/kdd-2026/KDD2026-HeimdaLLM-Slides.pdf' | relative_url }}">Slides (PDF)</a>
+      <a href="{{ '/files/talks/kdd-2026/KDD2026-HeimdaLLM-Poster.pdf' | relative_url }}">Poster (PDF)</a>
+      <a href="{{ '/files/talks/kdd-2026/KDD2026-HeimdaLLM.zip' | relative_url }}" download target="_self" title="Slides in PowerPoint and PDF, plus the poster PDF">Download all (ZIP, 21 MB)</a>
+    </div>
+  </div>
+</article>
+
+<article class="talk">
+  <time class="venue" datetime="2024-07-20">Jul 2024</time>
+  <div>
+    <h3>CIBD 2024</h3>
+    <p class="citation">July 20 · State Key Laboratory of Cognitive Intelligence, USTC &amp; iFlytek, Hefei</p>
+    <div class="talk-links"><a href="https://ustc-sunny.github.io/CIBD2024_sunhe.pdf">Poster (PDF)</a></div>
+  </div>
+</article>
+
+<article class="talk">
+  <time class="venue" datetime="2023-05">May 2023</time>
+  <div>
+    <h3>IEEE INFOCOM 2023</h3>
+    <p class="citation">May 17–20 · Stevens Institute of Technology, New York Area</p>
+    <div class="talk-links"><a href="https://ustc-sunny.github.io/INFOCOM2023_slides.pdf">Slides (PDF)</a></div>
+  </div>
+</article>
 
 <h2 id="-Project">Grants</h2>
 
