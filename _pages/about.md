@@ -126,6 +126,7 @@ School of Cyber Science and Technology, mentored by Prof. [Nenghao Yu](https://s
   - IEEE Transactions on Parallel and Distributed Systems (TPDS)
   - IEEE Transactions on Network and Service  Management (TNSM)
   - Pattern Recognition (PR)
+  - Big Data Mining and Analytics (BDMA)
 * External reviewer:
   - IEEE Transactions on Service Computing (TSC)
   - IEEE Transactions on Big Data (TBD)
